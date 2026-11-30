@@ -138,6 +138,7 @@ Donne au créateur un moyen de voir et rouvrir chaque coupe (par exemple une pag
 - **Toujours Adobe Podcast Enhance, sur toute la coupe**, pas de test avec/sans. Pourquoi : une voix propre et pleine retient mieux qu'une voix de pièce. Le plan gratuit accepte environ 30 min par fichier et 1 h par jour : envoie la coupe en fichiers de moins de **28 min**, coupés dans un silence entre deux mots, puis recolle-les à l'échantillon près sur l'image (vérifie la synchro).
 - Si Enhance n'est pas disponible : un débruitage + restauration locale (par exemple Resemble Enhance) n'est qu'un secours ; sa sortie peut arriver ~40 ms en retard (recale-la et revérifie la synchro), et ne livre jamais une voix que le créateur ne reconnaît plus. Compression douce (2:1 à -24 dB), pas de compression forte : elle remonte l'écho.
 - Après chaque nouvelle coupe validée, refais Enhance sur la nouvelle coupe.
+- **Une voix de synthèse (voix clonée, avatar) qui sonne artificielle est un défaut à corriger**, pas un détail : regénère-la ou change ses réglages avant le montage. Pourquoi : le spectateur entend une IA et décroche.
 - Livraison YouTube : la voix autour de **-14 LUFS** intégrés.
 
 ## 5. Ce qui passe à l'écran : une question par phrase
@@ -278,6 +279,7 @@ Enregistre chaque remarque du créateur AVANT de la corriger (temps sur la frise
 - **Net en 0,5 s, jamais vide** : l'entrée floutée d'un insert plein écran est finie en **0,34 s** et son premier contenu est à l'écran à **0,3 s**. Une marque ou un mot calé avant le début de l'insert ne retarde jamais l'entrée : il arrive juste après. Vérifie sur le RENDU, pas sur la frise.
 - **Un insert qui couvre un changement de prise commence avant et finit après** : jamais une coupe cachée à moitié.
 - **Sortie quand le sujet change**, pas avant que le spectateur ait lu ou vu l'action.
+- **Ce rythme est celui d'une vidéo longue** : une vidéo verticale courte (Shorts, Reels, TikTok) tirée du même film coupe sur chaque élément d'une liste et chaque nouvelle idée, sans temps de pause entre eux.
 - Durées : un écran tient le temps de l'étape (un clic ~3 à 6 s, un tutoriel complet 10 à 20 s), une carte de mot ~1,5 s, un B-roll 1,5 à 4 s. Un visage seul peut tenir 25 à 40 s sur une explication.
 
 > **Sans visage** : les pourcentages « hors visage » deviennent « hors capture d'écran » ; garde l'écart moyen de ~8 s entre deux éléments ajoutés (carte, plaque, texte cinétique, zoom sur la capture) et aucune image immobile de plus de ~11 s dans l'accroche.
