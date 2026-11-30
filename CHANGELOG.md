@@ -1,5 +1,6 @@
 # Historique des mises à jour
 
+- 2026-11-30 : Inserts : sept façons de jouer les quatre types d'inserts (ligne guide dessinée, graphique calé sur la voix, métamorphose de conteneur, emphase à deux polices, ouverture en bandes noires, vidéo dans un mot, finition argentique), chacune là où son moment existe, sans toucher aux règles d'alternance.
 - 2026-11-29 : Mouvement : le texte d'une carte bouge par lignes entières, jamais lettre par lettre, et ses lignes flottent ensemble sur un même rythme ; une capture d'écran garde ses vraies proportions (vérifiées sur un élément rond).
 - 2026-11-28 : Mouvement : une carte de texte (face-à-face, mots cinétiques, agenda) ne reste plus figée après ses entrées, chaque élément flotte sur sa propre phase (environ 20 px en 1080p).
 - 2026-11-28 : Mouvement : tout film sort en 60 fps, visage compris ; une prise plus lente (un avatar à 25 fps) est d'abord interpolée à 60 fps avec RIFE, partie par partie, avant la coupe.

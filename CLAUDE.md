@@ -180,6 +180,18 @@ Contrôle automatique sur la fiche des éléments : **échec** si un type est ab
 
 > **Sans visage** : les quatre types deviennent : vrais écrans, cartes motion plein écran, plaques posées sur la capture (zone vide), texte cinétique sur l'écran (à la place du texte derrière la tête). Les règles de part de visage deviennent des règles de variété : aucun même type plus de 60 s d'affilée, jamais plus de **2** cartes motion d'affilée sans retour à la capture, et la capture reste au moins **55 %** du corps quand la vidéo est une démo.
 
+**Sept façons de jouer ces quatre types** (jamais un cinquième type). Chacune sert là où son moment existe dans le script, jamais forcée dans chaque film, et toutes les règles d'alternance restent : les quatre types alternent, jamais plus de 2 éléments plein écran d'affilée, même objet même mouvement, au moins 6 styles d'entrée dont aucun sur plus de 35 % (section 9), le texte bouge par lignes entières, 60 fps avec flou de mouvement sur un geste sec, un son par événement (section 8). Une façon choisie pour un type d'objet le garde tout le film (le graphique qui monte sur ses mots monte toujours de la même façon).
+
+1. **La ligne guide dessinée** (carte plein écran) : une ligne couleur d'accent se dessine, la caméra suit sa pointe, chaque mot ou étape apparaît là où la ligne l'atteint, sur son mot dit, en zigzag vers le bas pour des phases. Pour la carte de la vidéo, un processus par étapes, le récapitulatif.
+2. **Le graphique calé sur la voix** (carte) : la courbe monte d'une marche pile sur chaque chiffre dit, un point la mène avec la caméra, le compteur roule, la ligne de grille franchie s'allume. Pour toute vraie série de chiffres, lus sur le vrai outil.
+3. **La métamorphose de conteneur** (carte ou plaque) : une même forme change de taille, d'arrondi et de couleur pendant que son contenu change derrière un court flou (une pastille devient une carte, une carte devient une coche). Pour les états d'un outil, un avant / après, l'appel à l'action. Chaque métamorphose et chaque clic de curseur a son son.
+4. **L'emphase à deux polices** (carte ou ligne derrière la tête) : le mot clé en grand, dans une serif grasse en italique (gratuite sur Google Fonts, sauf si la marque en a une), centré ; le reste de la phrase en petit dans la police de texte de `branding.json`, au-dessus et en dessous, toutes les lignes flottant ensemble. Pour une phrase choc ou une définition.
+5. **L'ouverture en bandes noires** (plan visage, ou premier plan de la vidéo sans visage) : deux bandes noires s'ouvrent pendant la première seconde de l'accroche seulement, plus jamais ensuite.
+6. **Une vidéo dans un mot** (carte) : un titre de chapitre en lettres géantes laisse voir un vrai clip à travers elles, puis la caméra traverse une lettre et entre dans le clip. Pour les titres de chapitre seulement, une fois par chapitre au plus, et le clip est réel (son écran, un plan de B-roll).
+7. **La finition argentique** (cartes et B-roll, jamais son visage ni un vrai écran) : un grain de film fin, une légère frange de couleur sur les gros textes, un rare voile de lumière à un changement de chapitre. Assez discret pour se lire comme une texture, jamais comme un effet.
+
+En option, pour un système expliqué comme un objet : une scène 3D isométrique.
+
 ### 6.2 Vrais écrans, surlignés, exacts
 
 - **Une vidéo plutôt qu'une image dès que la chose bouge** (défilement, clic, menu qui s'ouvre, résultat qui charge). Une image fixe seulement pour ce qui ne bouge pas (un chiffre, une ligne), et même là elle bouge : lente poussée + surlignage qui se dessine.
