@@ -1,5 +1,6 @@
 # Historique des mises à jour
 
+- 2026-11-30 : Morceaux : après le premier morceau validé, les suivants sont toujours rendus d'une traite mais montrés au créateur un par un, le suivant seulement après son accord ou ses remarques sur le précédent.
 - 2026-11-30 : Rythme et voix : le rythme posé reste réservé à la vidéo longue (un short coupe sur chaque élément et chaque idée), et une voix de synthèse qui sonne artificielle est un défaut à corriger.
 - 2026-11-30 : Inserts : sept façons de jouer les quatre types d'inserts (ligne guide dessinée, graphique calé sur la voix, métamorphose de conteneur, emphase à deux polices, ouverture en bandes noires, vidéo dans un mot, finition argentique), chacune là où son moment existe, sans toucher aux règles d'alternance.
 - 2026-11-29 : Mouvement : le texte d'une carte bouge par lignes entières, jamais lettre par lettre, et ses lignes flottent ensemble sur un même rythme ; une capture d'écran garde ses vraies proportions (vérifiées sur un élément rond).

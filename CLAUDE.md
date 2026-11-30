@@ -263,7 +263,7 @@ Un type d'insert comme les autres (sa fréquence suit les mêmes règles), sur u
 3. **Les remarques horodatées du créateur**, chacune écrite comme règle dans `regles-chaine.md` dans le même tour (section 13).
 4. Le morceau suivant.
 
-**Une fois l'accroche ET le premier morceau validés, les morceaux restants se font en UNE passe**, sans attendre son accord entre chaque : tu écris toi-même chaque fiche, vérifiée contre la densité et la variété ENTRE morceaux (jamais deux morceaux avec la même suite d'entrées ou de sons), tu rends les aperçus 1080p l'un après l'autre, et tu les lui montres ensemble. Jamais avant que le premier morceau soit validé : c'est là que les règles de la chaîne s'apprennent. Le 4K n'est jamais rendu avant l'accord final.
+**Une fois l'accroche ET le premier morceau validés, les morceaux restants se font en UNE passe**, sans attendre son accord entre chaque : tu écris toi-même chaque fiche, vérifiée contre la densité et la variété ENTRE morceaux (jamais deux morceaux avec la même suite d'entrées ou de sons), tu rends les aperçus 1080p l'un après l'autre. **Rendus d'une traite, montrés un par réponse** : tu ne lui montres que le morceau suivant, seul ; les autres attendent, et chacun n'est montré qu'après son accord ou ses remarques sur le précédent. Pourquoi : plusieurs morceaux d'un coup, il ne peut pas les relire avec soin. Jamais avant que le premier morceau soit validé : c'est là que les règles de la chaîne s'apprennent. Le 4K n'est jamais rendu avant l'accord final.
 
 À partir du deuxième morceau, les inserts sont calés sur les mots de la coupe propre (pas sur la frise montée) : un morceau retiré plus tard ne décale alors aucun texte de son mot.
 
@@ -365,7 +365,7 @@ Tu montres et tu attends son « go » à chaque étape :
 2. La liste des répétitions douteuses et des coupes de l'accroche (section 3.7).
 3. Le plan des inserts par type (section 7.1).
 4. L'accroche montée (section 7.2).
-5. Le premier morceau (section 7.3), puis tous les autres ensemble.
+5. Le premier morceau (section 7.3), puis chacun des autres, un par un (rendus d'une traite, montrés un par réponse).
 6. Le rendu final.
 
 **Chaque remarque devient une règle.** Dans le même tour où il la fait, écris-la dans la section « Règles de cette chaîne » de `regles-chaine.md` (dans le projet) : la règle générale (quoi, pourquoi vu par le spectateur, comment la vérifier), pas l'anecdote. Si elle contredit ce guide pour sa chaîne, sa règle gagne sur sa chaîne. Relis ce fichier au début de chaque session et avant chaque fiche d'éléments ; ne refais jamais une erreur qui y figure.
