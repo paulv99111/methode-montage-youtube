@@ -213,6 +213,7 @@ En option, pour un système expliqué comme un objet : une scène 3D isométriqu
 - **Un mot couvert par le cadre dégage chaque bord de 2 px** (un mot « presque dedans », sa dernière lettre sous le trait, est un échec).
 - **Un cadre sur plusieurs lignes encadre des lignes entières** : il finit en fin de ligne, jamais au milieu.
 - **Un cadre tient entier dans sa fenêtre** : la fenêtre ne zoome jamais au-delà de sa découpe ; choisis une image où l'élément est plus haut, ou prolonge la découpe dans une zone de page blanche. Refuse le rendu si un cadre dépasse.
+- **Aucun texte de carte ne sort jamais de l'image, vérifié dans un navigateur à chaque instant de la carte** : la taille de police se mesure sur la police elle-même (Pillow sur le fichier TTF, graisse et espacement des lettres compris), jamais devinée d'un nombre de caractères, et elle est calculée pour la FIN de la carte, après la dérive de caméra, les effets de zoom avant et le flottement. Puis charge chaque carte plein écran, avance de **0,1 s** en **0,1 s** et refuse toute lettre (l'encre, pas la boîte de la police) à moins de **16 px** d'un bord pendant **0,3 s** ou plus ; une ligne qui sort de l'image s'efface en fondu avant d'atteindre le bord. Refuse l'aperçu et le rendu sur un échec. Pourquoi : un titre coupé aux deux bords se voit tout de suite.
 
 ### 6.4 Structure : l'agenda
 
