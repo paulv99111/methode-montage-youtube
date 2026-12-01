@@ -1,5 +1,6 @@
 # Historique des mises à jour
 
+- 2026-12-01 : Texte derrière la tête : le masque de la personne combine deux masques tranchés net dans le temps, et chaque image de chaque découpe est notée et lue sur planche contact avant de montrer l'aperçu.
 - 2026-11-30 : Masque, URL et validation : le masque du texte derrière la tête est contrôlé et lissé avant de composer, un outil critiqué s'affiche sans son adresse, et la réponse qui demande une validation porte toujours l'aperçu.
 - 2026-11-30 : Validation et cadrage : chaque aperçu à valider est mis directement dans la conversation, un par réponse, et chaque zoom garde les yeux du créateur entre 30 et 42 % de la hauteur de l'image.
 - 2026-11-30 : Morceaux : après le premier morceau validé, les suivants sont toujours rendus d'une traite mais montrés au créateur un par un, le suivant seulement après son accord ou ses remarques sur le précédent.
