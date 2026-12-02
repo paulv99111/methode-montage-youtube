@@ -1,5 +1,6 @@
 # Historique des mises à jour
 
+- 2026-12-02 : Corrections : chaque clip de correction porte la voix du créateur, et un clip sans piste audio est refusé avant d'être montré.
 - 2026-12-01 : Corrections : une correction faite par l'IA d'elle-même revient aussi comme son propre clip, et un morceau déjà montré dont un insert a été refait sans correction enregistrée n'est jamais remontré en entier.
 - 2026-12-01 : Cartes : aucun texte ne sort de l'image, la police est mesurée sur la police elle-même pour la fin de la carte, et chaque carte est vérifiée toutes les 0,1 s (aucune lettre à moins de 16 px d'un bord).
 - 2026-12-01 : Texte derrière la tête : le masque de la personne combine deux masques tranchés net dans le temps, et chaque image de chaque découpe est notée et lue sur planche contact avant de montrer l'aperçu.

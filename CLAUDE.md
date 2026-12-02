@@ -275,6 +275,8 @@ Enregistre chaque remarque du créateur AVANT de la corriger (temps sur la frise
 
 **Une correction que tu fais de toi-même compte aussi** (par exemple redimensionner des cartes pour qu'elles tiennent dans l'image) : elle est enregistrée comme une remarque et revient comme son propre clip. Contrôle avant chaque aperçu et avant le rendu final : refuse de remontrer un morceau déjà montré si un de ses inserts a été rendu de nouveau depuis sans modification enregistrée. Pourquoi : remontré en entier, le créateur doit tout revoir pour trouver ce qui a changé. Une modification d'un morceau déjà validé revient seule, en clip, avec son temps dans le badge de chaque endroit.
 
+**Un clip de correction porte la voix du créateur** : découpe-le dans l'aperçu complet (son compris), ou pose sous les nouveaux rendus le mixage audio aux mêmes temps. Pourquoi : un clip découpé dans le seul rendu des cartes est muet. Contrôle avant de montrer : refuse tout clip de correction sans piste audio.
+
 ### 7.5 Densité et timing
 
 - **Cibles de densité** (éléments plein écran, toute la vidéo) : environ **8 s** entre deux éléments ; **45 à 73 %** des 75 premières secondes hors visage. Dans le corps (après 75 s) : médiane ~**11 s** entre éléments, ~**26 %** hors visage, aucun plan visage de plus de ~**45 s** ; les éléments tombent sur chaque outil, chiffre, exemple (en rafale), concept et changement de section, et la plupart durent 1 à 4 s. Mesure le rendu avant de le montrer. Pourquoi : une accroche dense et un corps vide donnent « trop de face caméra ».
