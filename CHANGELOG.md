@@ -1,5 +1,6 @@
 # Historique des mises à jour
 
+- 2026-12-04 : Texte derrière la tête : il reste toujours devinable (60 % de l'encre de chaque ligne et la moitié des lettres de chaque mot visibles), et une ligne courte n'est jamais centrée sur la tête.
 - 2026-12-02 : Rendu final : avant le premier segment 4K, l'IA liste chaque insert qui manque en 4K (découpes des textes derrière la tête comprises, rendues en deux étapes) et refait elle-même la base 4K périmée de l'accroche.
 - 2026-12-02 : Corrections : une correction ne refait que les fenêtres autour de chaque changement, recollées dans l'ancien aperçu, au lieu de rendre tout le morceau de nouveau.
 - 2026-12-02 : Corrections : chaque clip de correction porte la voix du créateur, et un clip sans piste audio est refusé avant d'être montré.
