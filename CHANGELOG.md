@@ -1,5 +1,6 @@
 # Historique des mises à jour
 
+- 2026-12-08 : La coupe se resserre (silences ramenés à 0,20 s dans l'accroche et 0,22 s dans le corps, jointures à 0,16 s sur un vrai creux), l'accroche ne vend jamais et n'a plus d'agenda, le cadrage cache chaque changement de prise, le masque derrière la tête passe à BiRefNet-portrait et le rendu final à 45 Mb/s en HEVC.
 - 2026-12-07 : Texte derrière la tête : la découpe de la personne est un masque net élargi de 1 px et adouci de 0,8 px, posé tel quel, sans flou ni élargissement en plus (sinon une lueur apparaît le long de ses vêtements).
 - 2026-12-04 : Texte derrière la tête : il reste toujours devinable (60 % de l'encre de chaque ligne et la moitié des lettres de chaque mot visibles), et une ligne courte n'est jamais centrée sur la tête.
 - 2026-12-02 : Rendu final : avant le premier segment 4K, l'IA liste chaque insert qui manque en 4K (découpes des textes derrière la tête comprises, rendues en deux étapes) et refait elle-même la base 4K périmée de l'accroche.
