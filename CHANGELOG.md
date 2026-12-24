@@ -1,5 +1,6 @@
 # Historique des mises à jour
 
+- 2026-12-24 : Inserts et appel à l'action : ajout de six modèles explicatifs pour le corps de la vidéo et l'appel à l'action ChatSEO (panneau latéral dépoli sur ~44 % de l'image, preuve de résultats réels, rideau avant / après avec anneau d'actions accomplies, toile partagée à panoramique, repères discrets en marge et appel à l'action interactif en 4 modes), l'accroche gardant son style dynamique sans vente.
 - 2026-12-16 : Mouvement : un curseur qui clique à l'écran se cale désormais sur la position réelle de l'élément cible (et non sur des coordonnées devinées), avec un contrôle avant le rendu que la pointe tombe bien sur le bouton à l'image du clic.
 - 2026-12-09 : Mouvement : la règle du mouvement permanent (plafond d'images immobiles et flottement forcé des cartes) est supprimée pour que cartes, textes et interfaces puissent se poser nettement à la lecture, et le contrôle des plans figés ne vise plus que les plans 3D bruts.
 - 2026-12-08 : La coupe se resserre (silences ramenés à 0,20 s dans l'accroche et 0,22 s dans le corps, jointures à 0,16 s sur un vrai creux), l'accroche ne vend jamais et n'a plus d'agenda, le cadrage cache chaque changement de prise, le masque derrière la tête passe à BiRefNet-portrait et le rendu final à 45 Mb/s en HEVC.

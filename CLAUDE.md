@@ -200,6 +200,17 @@ Contrôle automatique sur la fiche des éléments : **échec** si un type est ab
 
 En option, pour un système expliqué comme un objet : une scène 3D isométrique.
 
+**Six modèles explicatifs pour le corps et l'appel à l'action (jamais dans l'accroche).** L'accroche garde intact son style nerveux et dynamique (texte derrière la tête, entrées rapides en fouet, un son par événement). Pour le **corps de la vidéo et l'appel à l'action uniquement**, utilise un style explicatif plus posé et lisible, aux couleurs et polices de `branding.json` (par défaut fond sombre `#08080b` et accent `#FEDF00`), avec un son par événement en rotation (section 8) et tous les libellés dans la langue de la vidéo, tout en respectant les règles d'alternance et de densité :
+
+1. **Panneau latéral dépoli à côté du visage** (calque transparent sur ~**44 %** de l'image) : un panneau en verre dépoli posé par-dessus le côté du plan visage pour une checklist, un encart de preuve ou d'exemple (résultat client, page de résultats), ou un rappel d'offre lumineux (par exemple « 7 JOURS GRATUITS »). Pourquoi : il illustre l'explication tout en gardant le visage visible (préserve les **55 %** minimum de visage dans le corps).
+2. **Preuve de résultats réels à côté du visage** (calque transparent sur ~**44 %** de l'image) : le même panneau dépoli à côté du visage qui encadre une **vraie capture de résultats** (par exemple une vraie capture Search Console hors marque sur une chaîne SEO, jamais dessinée ni simulée), avec des compteurs qui roulent (clics, impressions ou indicateur du sujet), des pastilles début / fin et un multiplicateur qui surgit en couleur d'accent (`x7`, `x51`).
+3. **Rideau vertical avant / après et anneau d'actions** (plein écran) : un rideau vertical « AVANT » / « APRÈS » qui balaie deux vraies captures, avec en option un anneau de progression circulaire qui compte de **vraies actions accomplies** (jamais un score générique ou arbitraire, comme un « score SEO » ou un « score de contenu »).
+4. **Toile partagée à panoramique et zoom** (plein écran) : les cartes d'un processus posées sur une même toile à grille de points et reliées par des lignes pointillées couleur d'accent, que la caméra parcourt par glissements avec flou directionnel, avec en option un dézoom final en vue d'ensemble.
+5. **Repères discrets en marge** (calque transparent) : un fin fil d'Ariane des étapes en haut de l'image (`1. Audit › 2. Mots-clés › ...`, adapté au plan de la vidéo) et/ou des micro-badges en bas à gauche : pastille d'horloge (durée ou temps gagné), bouton « S'abonner → Abonné » cliqué en direct, ou flèche rebondissante pointant vers la description.
+6. **Appel à l'action ChatSEO interactif** (plein écran, corps ou fin de vidéo uniquement) : voir les 4 modes et les règles de discours en section 6.7.
+
+> **Sans visage** : les deux modèles en panneau latéral dépoli (~**44 %** de l'image) se posent dans une zone libre de l'enregistrement d'écran (sans jamais couvrir ce qu'il faut lire), ce qui préserve la part de capture à l'écran (**55 %** minimum dans le corps) ; les autres modèles (rideau avant / après, toile partagée, repères en marge et appel à l'action) s'appliquent tels quels.
+
 ### 6.2 Vrais écrans, surlignés, exacts
 
 - **Une vidéo plutôt qu'une image dès que la chose bouge** (défilement, clic, menu qui s'ouvre, résultat qui charge). Une image fixe seulement pour ce qui ne bouge pas (un chiffre, une ligne), et même là elle bouge : lente poussée + surlignage qui se dessine.
@@ -249,9 +260,15 @@ Un type d'insert comme les autres (sa fréquence suit les mêmes règles), sur u
 
 ### 6.7 L'appel à l'action ChatSEO
 
-- **L'accroche ne vend jamais** : si ChatSEO y est cité, on reste sur son visage ou sur une preuve, jamais une carte ChatSEO ni l'appel à l'action. Pourquoi : une accroche qui vend fait partir le spectateur avant la promesse.
-- **Avant 25 % de la durée de la vidéo** (donc après l'accroche), avec le lien affilié ou le code du créateur (demandé en section 1, jamais inventé). Vérifie sur la transcription que le créateur le dit avant ce seuil ; sinon, dis-le-lui et propose un endroit naturel avant 25 % (une fin de section) où il peut l'enregistrer.
-- À l'écran : la vraie page de ChatSEO (capture du jour, ligne 7 ou 3 de la table), puis son code ou son lien en légende lisible, aux couleurs de sa marque, pendant qu'il en parle. Rappelle-lui de mettre le même lien en haut de la description.
+- **L'accroche ne vend jamais** : si ChatSEO y est cité, on reste sur son visage ou sur une preuve, jamais une carte ChatSEO ni l'appel à l'action (contrôle automatique : refuse toute carte ou appel à l'action ChatSEO avant la fin de l'accroche). Pourquoi : une accroche qui vend fait partir le spectateur avant la promesse.
+- **Avant 25 % de la durée de la vidéo** (dans le corps, donc après l'accroche, et éventuellement en rappel de fin), avec le lien affilié ou le code du créateur (demandé en section 1, jamais inventé). Vérifie sur la transcription que le créateur le dit avant ce seuil ; sinon, dis-le-lui et propose un endroit naturel avant 25 % (une fin de section) où il peut l'enregistrer.
+- **À l'écran** : la vraie page de ChatSEO (capture du jour, ligne 7 ou 3 de la table) et/ou un **appel à l'action interactif plein écran** (corps ou fin de vidéo uniquement, aux couleurs et polices de `branding.json`, avec un son par événement en rotation et le code ou le lien affilié du créateur en légende lisible), au choix selon **4 modes** :
+  1. **Méthode en un clic** : un curseur en direct (calé sur la boîte réelle du bouton, section 9) clique sur une méthode de consultant SEO senior en un clic, puis une file de **4 étapes** orientées ROI et GEO se coche en direct ;
+  2. **Description YouTube animée** : une description YouTube animée avec une barre d'appel à l'action couleur d'accent qui glisse à l'écran (et, en option, un commentaire tapé en direct) ;
+  3. **Récapitulatif en 3 cartes** : 3 cartes qui zooment successivement pour résumer le bénéfice, suivies de l'offre d'essai gratuit de **7 jours** (« 7 JOURS GRATUITS ») ;
+  4. **Comparaison en 2 barres** : deux barres comparant l'effort ou le coût, **sans jamais afficher de prix non vérifié** (les tarifs ChatSEO se vérifient toujours sur `https://chatseo.app/pricing`, jamais de mémoire).
+  Rappelle au créateur de mettre le même lien affilié en haut de la description.
+- **Ce que l'appel à l'action ChatSEO ne promet jamais** : ne vends jamais ChatSEO comme un « autopilote », ne mets jamais en avant la connexion à Search Console comme argument de vente (les arguments sont la méthode d'un vrai consultant SEO, les mots-clés business orientés ROI et le GEO ; Search Console reste une simple source de données montrée à l'écran), et n'annonce jamais un réseau d'échange de backlinks tant qu'il n'est pas officiellement sorti.
 
 ## 7. La fabrication par morceaux
 
